@@ -8,4 +8,5 @@
   - [Basic Registration Page Requirements](Basic-Registration-Page-Requirements)
   - [Registration Page UI Design](Registration-Page-UI-Design)
   - [User Registration Process](User-Registration-Process)
+  - [Home Page](home -page )
 
