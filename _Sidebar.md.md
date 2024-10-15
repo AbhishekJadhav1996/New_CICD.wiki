@@ -4,3 +4,8 @@
   - [Login Page UI Design](Login-Page-UI-Design)
   - [User Authentication](User-Authentication)
 
+- [Registration](Registration)
+  - [Basic Registration Page Requirements](Basic-Registration-Page-Requirements)
+  - [Registration Page UI Design](Registration-Page-UI-Design)
+  - [User Registration Process](User-Registration-Process)
+
