@@ -22,7 +22,6 @@ Use appropriate ARIA roles for screen readers.
 Non-Functional Requirements
 Performance
 
-The login should complete within 2 seconds under normal load.
 Security
 
 Passwords must be encrypted during transmission (SSL/TLS).
